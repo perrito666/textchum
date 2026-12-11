@@ -7,4 +7,4 @@ description = "Debug Adapter Protocol client: one session per debugged program."
 
 [dependencies]
 textchum-core = { path = "../textchum-core" }
-serde_json = "1"
+serde_json.workspace = true
